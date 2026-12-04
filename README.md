@@ -30,4 +30,6 @@ I study what a shared quantum service can check **before** it runs a circuit and
 - **[AutopilotV](https://github.com/JustinWoodring/AutopilotV)** — an earlier desktop project that coordinates coding-agent CLIs across development and review tasks while leaving approvals and merges to people.
 - **[zest](https://github.com/JustinWoodring/zest)** — install and update Zig command-line tools from Git or Zigistry. It builds them locally, stages them under your user account, and keeps track of what you installed.
 
-I started **quantumBR**, a Baton Rouge community for people learning and working in quantum computing. Away from the keyboard: Asimov, judo, and iaido.
+I started **quantumBR**, a Baton Rouge community for people learning and working in quantum computing.
+
+Away from the keyboard, I’m usually 3D printing something, launching model rockets, or getting lost in *Clair Obscur: Expedition 33*.
