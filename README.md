@@ -21,7 +21,7 @@ I’m a computer scientist and PhD candidate at LSU’s Cybersecurity Lab in Bat
 
 I study what a shared quantum service can check **before** it runs a circuit and what it can observe **during** execution. My dissertation research, *Trust Before Execution*, connects these two sides of the problem.
 
-- **[QATT&CK](https://repository.lsu.edu/gradschool_theses/6279/)** — my master’s thesis, extending the ATT&CK vocabulary to reason about threats to hybrid quantum–classical infrastructure.
+- **[QATT&CK](https://repository.lsu.edu/gradschool_theses/6279/)** — my master’s thesis, extending the ATT&CK vocabulary to reason about threats to hybrid quantum–classical infrastructure. Browse the [taxonomy and viewer](https://github.com/JustinWoodring/qattack), including the [interactive technique matrix](https://justinwoodring.github.io/qattack/).
 - **[BadQubits](https://arxiv.org/abs/2609.18965)** — a preprint on whether a static classifier can flag structurally harmful quantum circuits for review before they run.
 
 ## Other things I’ve built
